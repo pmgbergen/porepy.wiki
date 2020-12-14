@@ -1,8 +1,9 @@
 NOTE: This wiki is under construction. 
 
-The intention is to give an overview of PorePy, covering high-level functionality and capacities of the code as well as discussing lessons learned while developing the code.
+The intention is to give an [overview of PorePy](https://github.com/pmgbergen/porepy/wiki/Main-functionality), covering high-level functionality and capacities of the code as well as discussing lessons learned while developing the code. The aim is not to provide a how-to-use guide for the code; for that see the [tutorials](https://github.com/pmgbergen/porepy/tree/develop/tutorials).
 
-## Why PorePy?
+
+## What is PorePy?
 PorePy is a research code that is mainly developed at the Department of Mathematics at the University of Bergen. The code is aimed at simulation of multiphysics processes in fractured porous media. Specifically, the code is typically applied to
 1. Develop simulation technology for fractured porous media. This includes discretization methods and coupling schemes.
 2. Study processes that cannot be properly represented by standard simulation tools.
