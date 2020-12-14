@@ -5,3 +5,7 @@ To cover: Main steps in mixed-dimensional problems:
 4. ?
 
 Data model. 
+
+For more information, see
+* Geometry / meshing
+* Discretizations
